@@ -1,9 +1,9 @@
 class SketchcraftCli < Formula
   desc "Headless command-line version of the SketchCraft 3D modeler"
   homepage "https://trysketchcraft.com"
-  url "https://github.com/jasonsutter87/sketchcraft/releases/download/v0.3.25/sketchcraft-cli-macos-arm64.zip"
-  version "0.3.25"
-  sha256 "0169d26849d7ef95e4497ec91d9e94f06daf3451c82888df31b8c84217390d97"
+  url "https://github.com/jasonsutter87/sketchcraft/releases/download/v0.3.26/sketchcraft-cli-macos-arm64.zip"
+  version "0.3.26"
+  sha256 "2cb14f9905b9ccc7f3720ed61449892f92a16bad939e5a99c2f4ca5c48dc80b2"
   license "MIT"
 
   depends_on arch: :arm64
