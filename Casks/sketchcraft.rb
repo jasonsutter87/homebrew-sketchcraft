@@ -1,8 +1,8 @@
 cask "sketchcraft" do
-  version "0.3.26"
-  sha256 "e3788f2bba3e3ccf4a188aea33580a1567ed5718dc4cd060ce14003c508c65a8"
+  version "0.3.27"
+  sha256 "ccc4e6cdd264c1089eb6f0ae79657fba7163c6f2a3296656c97c7d024b92e40f"
 
-  url "https://github.com/jasonsutter87/sketchcraft/releases/download/v0.3.26/SketchCraft_0.3.26_universal.dmg"
+  url "https://github.com/jasonsutter87/sketchcraft/releases/download/v0.3.27/SketchCraft_0.3.27_universal.dmg"
   name "SketchCraft"
   desc "Free 3D modeler for drawing, shaping and presenting models"
   homepage "https://trysketchcraft.com"
